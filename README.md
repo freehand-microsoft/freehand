@@ -33,9 +33,6 @@ them well: with weaker models, traditional harnesses still do better ([Results](
 
 ## Install
 
-Supported platforms: **macOS and Linux**.
-**Native Windows: coming soon.**
-
 [View all releases](../../releases)
 
 | Platform | Download | Run |
